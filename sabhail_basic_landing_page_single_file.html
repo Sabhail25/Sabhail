@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sábháil | Cork DSGBV Services – Basic Info</title>
+  <meta name="description" content="Sábháil is an accessible, discreet way to find Domestic, Sexual and Gender-Based Violence (DSGBV) services across Cork City & County." />
+  <meta property="og:title" content="Sábháil – Cork DSGBV Services" />
+  <meta property="og:description" content="Find safe, local support. Simple, accurate, and discreet." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#5b9c9c" />
+  <style>
+    :root {
+      --bg-light: #b9d3d2;
+      --bg-dark: #1a3b3b;
+      --accent: #006f66;
+      --accent-light: #4cb5ad;
+      --text-dark: #062b27;
+      --text-light: #f8faf9;
+      --muted: #d3e3e1;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-light) 0%, #e7f3f3 100%);
+      color: var(--text-dark);
+    }
+
+    header {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      letter-spacing: 0.03em;
+      margin: 0;
+    }
+
+    .quick-exit {
+      background: #b91c1c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 0.6rem 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 2rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    .hero h2 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 0.8rem 1.2rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: 0.6rem;
+    }
+
+    .btn.secondary {
+      background: var(--accent-light);
+      color: var(--text-dark);
+    }
+
+    section {
+      margin-top: 2rem;
+      background: white;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    h3 {
+      color: var(--accent);
+    }
+
+    .list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .list li {
+      background: var(--muted);
+      border-radius: 10px;
+      padding: 0.8rem;
+      margin: 0.4rem 0;
+    }
+
+    footer {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+  </style>
+  <script>
+    function quickExit() {
+      window.location.href = 'https://www.bbc.com/weather';
+      try { history.replaceState(null, '', 'https://www.bbc.com/weather'); } catch(e) {}
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Sábháil</h1>
+    <button class="quick-exit" onclick="quickExit()">Quick Exit</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Find Support. Stay Safe.</h2>
+        <p><strong>Sábháil</strong> is Cork’s Domestic, Sexual & Gender-Based Violence (DSGBV) Service Directory. It helps you find safe, local, and confidential support across Cork City & County.</p>
+        <button class="btn">Get Help Now</button>
+        <button class="btn secondary">For Professionals</button>
+      </div>
+    </section>
+
+    <section>
+      <h3>Emergency Contacts</h3>
+      <ul class="list">
+        <li><strong>999 / 112</strong> — Emergency Services (Gardaí, Ambulance, Fire)</li>
+        <li><strong>National Women’s Aid Helpline</strong> — 1800 341 900</li>
+        <li><strong>Rape Crisis 24/7 Helpline</strong> — 1800 778 888</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>For Professionals</h3>
+      <p>Supports referral, signposting and collaboration between statutory, community, and voluntary DSGBV services in Cork.</p>
+    </section>
+
+    <section>
+      <h3>Privacy & Safety</h3>
+      <ul class="list">
+        <li>Use a private or incognito window.</li>
+        <li>Click <strong>Quick Exit</strong> to leave this page fast.</li>
+        <li>No personal data is collected on this basic page.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Sábháil — Cork DSGBV Services | Basic Info</p>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
